@@ -1,0 +1,6 @@
+_pycache_/
+*.mp3
+*.tmp
+ved_memory.json
+ved_notes.json
+previousconvo/

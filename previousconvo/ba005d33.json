@@ -1,0 +1,22 @@
+{
+  "id": "ba005d33",
+  "title": "\"Hello from the Computer\"",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi"
+    },
+    {
+      "role": "assistant",
+      "content": "Hi Captain! All good? Need assistance with something?"
+    },
+    {
+      "role": "user",
+      "content": "i want to use brave"
+    },
+    {
+      "role": "assistant",
+      "content": "Captain, Brave browser it is then! You can open Brave by typing \"brave\" in your start menu (Windows) or spotlight search (Mac), and then click on the Brave icon to launch it."
+    }
+  ]
+}

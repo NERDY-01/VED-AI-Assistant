@@ -1,0 +1,30 @@
+{
+  "id": "388f71ff",
+  "title": "\"I'm sorry, I don't recall\"",
+  "messages": [
+    {
+      "role": "user",
+      "content": "what did we talk about earlier?"
+    },
+    {
+      "role": "assistant",
+      "content": "Captain, we chatted about electronics and inverters earlier. I explained the basics of inverting amplifiers and discussed the steps involved in making an inverter."
+    },
+    {
+      "role": "user",
+      "content": "no i mean what did we talk in welcome to chat convo"
+    },
+    {
+      "role": "assistant",
+      "content": "Captain, let me check... Ah yes! In our initial conversation, you said \"hello\", and then I introduced myself as VED, your loyal AI companion for Vansh. That's where our chat started, Captain!"
+    },
+    {
+      "role": "user",
+      "content": "ok exit"
+    },
+    {
+      "role": "assistant",
+      "content": "Captain, it was nice chatting with you. See you around!"
+    }
+  ]
+}

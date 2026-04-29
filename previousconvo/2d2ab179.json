@@ -1,0 +1,14 @@
+{
+  "id": "2d2ab179",
+  "title": "Untitled",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi"
+    },
+    {
+      "role": "assistant",
+      "content": "Something went wrong on my end."
+    }
+  ]
+}
